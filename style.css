@@ -1,4 +1,3 @@
-style.css:
 /* ================= PART 2: GLOBAL RESET ================= */
 * {
     box-sizing: border-box;
@@ -110,18 +109,15 @@ button:hover {
 }
 
 /* ================= PART 3: MAIN PAGE ================= */
-/* Adds space between the header and all dashboard content. */
 .page {
     padding: 35px 5%;
 }
 
-/* Gives descriptions in the main area a soft blue-grey color. */
 .page p {
     color: #91a8c5;
 }
 
 /* ================= PART 3: KPI CARDS ================= */
-/* display: grid creates the layout; repeat(4, 1fr) makes four equal columns. */
 .kpi-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -129,26 +125,22 @@ button:hover {
     margin-bottom: 30px;
 }
 
-/* Shared rule: applies to KPI cards now and to panels added in Part 4. */
 .kpi-card, .panel {
     background: #14243a;
     border: 1px solid #2a4262;
     border-radius: 12px;
 }
 
-/* Space inside a card and a smooth transition when it is hovered. */
 .kpi-card {
     padding: 22px;
     transition: 0.2s;
 }
 
-/* Lifts the card 3 pixels when the mouse points at it. */
 .kpi-card:hover {
     border-color: #438cff;
     transform: translateY(-3px);
 }
 
-/* Small uppercase KPI label. */
 .kpi-card span {
     color: #91a8c5;
     font-size: 10px;
@@ -156,22 +148,18 @@ button:hover {
     font-weight: bold;
 }
 
-/* Large KPI number, which JavaScript will update in later parts. */
 .kpi-card h2 {
     color: #54a5ff;
     font-size: 29px;
     margin: 14px 0 8px;
 }
 
-/* Small description below the number. */
 .kpi-card p {
     color: #91a8c5;
     font-size: 12px;
 }
 
-
 /* ================= PART 4: SECTION HEADING ================= */
-/* Arranges the title on the left and live indicator on the right. */
 .section-heading {
     display: flex;
     justify-content: space-between;
@@ -198,7 +186,6 @@ button:hover {
 }
 
 /* ================= PART 4: COMMON PANEL STYLING ================= */
-/* Background, border and radius are already defined in Part 3. */
 .panel {
     padding: 22px;
     margin-bottom: 20px;
@@ -232,7 +219,6 @@ button:hover {
     border-radius: 7px;
 }
 
-/* Allows wide tables to scroll within the panel. */
 .table-container {
     width: 100%;
     overflow-x: auto;
@@ -261,7 +247,6 @@ td {
     color: #dce8f8;
 }
 
-/* Row hover and example selected-row styling. */
 tbody tr {
     cursor: pointer;
 }
@@ -284,4 +269,9 @@ tbody td:nth-child(3) {
     color: #91a8c5;
     font-size: 12px;
     margin-top: 12px;
+}
+
+.pic {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
 }
